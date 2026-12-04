@@ -1,0 +1,9 @@
+{
+  "2": {
+    "id": 2,
+    "name": "Karma",
+    "email": "karma@gmail.com"
+  },
+  "nextId": 1,
+  "users": {}
+}
